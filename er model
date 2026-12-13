@@ -1,0 +1,11 @@
+warning: in the working copy of 'server/models/User.js', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/server/models/User.js b/server/models/User.js[m
+[1mindex 313fc95..dcafd7d 100644[m
+[1m--- a/server/models/User.js[m
+[1m+++ b/server/models/User.js[m
+[36m@@ -1,5 +1,4 @@[m
+ import mongoose from "mongoose";[m
+[31m-[m
+ export const CATEGORIES = ["Food", "Rent", "Transport", "Shopping", "Bills", "Health", "Fun"];[m
+ const defaultBudgets = { Food: 8000, Rent: 15000, Transport: 3000, Shopping: 5000, Bills: 4000, Health: 2000, Fun: 3000 };[m
+ [m

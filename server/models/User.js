@@ -1,5 +1,4 @@
 import mongoose from "mongoose";
-
 export const CATEGORIES = ["Food", "Rent", "Transport", "Shopping", "Bills", "Health", "Fun"];
 const defaultBudgets = { Food: 8000, Rent: 15000, Transport: 3000, Shopping: 5000, Bills: 4000, Health: 2000, Fun: 3000 };
 
