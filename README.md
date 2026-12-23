@@ -49,7 +49,7 @@ Dashboard with SVG donut and bar charts · add/edit/delete transactions · searc
 | PUT | /api/budgets | set a category limit |
 | GET | /api/health | server check |
 
-## Troubleshooting
+##Troubleshooting
 - **"Server error (is MongoDB reachable?)"**: wrong `MONGODB_URI`, wrong password, or Atlas Network Access missing `0.0.0.0/0`.
 - **API works locally but not on Vercel**: add the environment variables in the Vercel dashboard, then redeploy.
 - **Special characters in your DB password** must be URL-encoded (`@` becomes `%40`).
